@@ -28,19 +28,19 @@ if (header) {
                 <i class="fa-solid fa-bars"></i>
             </label>
 
-          <nav class="links">
+             <nav class="links">
 
-    <a href="index.html">Home</a>
+    <a href="../index.html">Home</a>
 
-    <a href="#services">Services</a>
+    <a href="../index.html#services">Services</a>
 
-    <a href="./pages/providers.html">Providers</a>
+    <a href="../pages/providers.html">Providers</a>
 
-    <a href="#about">About</a>
+    <a href="../index.html#about">About</a>
 
-    <a href="./pages/bookings.html">My Bookings</a>
+    <a href="../pages/bookings.html">My Bookings</a>
 
-  </nav>
+</nav>
 
         </div>
 
