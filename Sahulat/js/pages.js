@@ -28,19 +28,19 @@ if (header) {
                 <i class="fa-solid fa-bars"></i>
             </label>
 
-            <nav class="links">
+          <nav class="links">
 
-                <a href="index.html">Home</a>
+    <a href="index.html">Home</a>
 
-                <a href="index.html#services">Services</a>
+    <a href="#services">Services</a>
 
-                <a href="providers.html">Providers</a>
+    <a href="./pages/providers.html">Providers</a>
 
-                <a href="index.html#about">About</a>
+    <a href="#about">About</a>
 
-                <a href="bookings.html">My Bookings</a>
+    <a href="./pages/bookings.html">My Bookings</a>
 
-            </nav>
+  </nav>
 
         </div>
 
@@ -91,19 +91,19 @@ if (footer) {
 
             </div>
 
-            <div class="footer-column">
+           <div class="footer-column">
 
-                <h3>Quick Links</h3>
+    <h3>Quick Links</h3>
 
-                <a href="../index.html">Home</a>
+    <a href="../index.html">Home</a>
 
-                <a href="../index.html#about">About Us</a>
+    <a href="../index.html#about">About Us</a>
 
-                <a href="../pages/providers.html">Find Providers</a>
+    <a href="../pages/providers.html">Find Providers</a>
 
-                <a href="bookings.html">My Bookings</a>
+    <a href="../pages/bookings.html">My Bookings</a>
 
-            </div>
+</div>
 
             <div class="footer-column">
 
