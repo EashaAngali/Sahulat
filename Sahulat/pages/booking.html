@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Sahulat | Book Service</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/pages.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<section class="page-hero">
+
+  <div>
+    <p>HOME / SERVICES / BOOKING</p>
+
+    <h1>Book Your Service</h1>
+
+    <p>
+      Schedule a service at your convenience.
+    </p>
+  </div>
+
+</section>
+
+<main class="page-container booking-layout">
+
+  <!-- Booking Form -->
+
+  <section class="form-card">
+    <a href="../index.html" class="back-btn">
+
+      <i class="fa-solid fa-arrow-left"></i>
+
+      Back to Home
+
+    </a>
+    <h2>Booking Details</h2>
+
+    <p class="muted">
+      Please complete your information below.
+    </p>
+
+    <form id="booking-form" novalidate>
+
+      <div class="form-grid">
+
+        <div class="field">
+
+          <label for="name">Full Name</label>
+
+          <input type="text"
+                 id="name"
+                 placeholder="Enter full name"
+                 minlength="2"
+                 maxlength="80"
+                 required>
+
+        </div>
+
+        <div class="field">
+
+          <label for="phone">Phone Number</label>
+
+          <input type="tel"
+                 id="phone"
+                 placeholder="03XXXXXXXXX"
+                 pattern="03[0-9]{9}"
+                 title="Enter an 11-digit Pakistani mobile number"
+                 required>
+
+        </div>
+
+        <div class="field">
+
+          <label for="booking-area">Area</label>
+
+          <select id="booking-area" required>
+
+            <option value="">Select Your Area</option>
+
+          </select>
+
+        </div>
+
+        <div class="field">
+
+          <label for="date">Booking Date</label>
+
+          <input type="date"
+                 id="date"
+                 required>
+
+        </div>
+
+        <div class="field full-width">
+
+          <label for="time">Time Slot</label>
+
+          <select id="time" required>
+
+            <option value="">
+              Select time slot
+            </option>
+
+            <option>09:00 AM - 11:00 AM</option>
+
+            <option>11:00 AM - 01:00 PM</option>
+
+            <option>02:00 PM - 04:00 PM</option>
+
+            <option>04:00 PM - 06:00 PM</option>
+
+          </select>
+
+        </div>
+
+        <div class="field full-width">
+
+          <label for="notes">
+            Additional Notes (Optional)
+          </label>
+
+          <textarea id="notes"
+                    rows="5"
+                    maxlength="500"
+                    placeholder="Describe your service requirements..."></textarea>
+
+        </div>
+
+      </div>
+
+      <p id="form-message"
+         role="status"
+         aria-live="polite"></p>
+
+      <button type="submit"
+              class="primary-btn wide-btn"
+              disabled>
+
+        <i class="fa-solid fa-calendar-check"></i>
+
+        Confirm Booking
+
+      </button>
+
+      <a href="bookings.html"
+         id="view-bookings"
+         class="primary-btn wide-btn"
+         hidden>
+
+        View My Bookings
+
+      </a>
+
+    </form>
+
+  </section>
+
+  <!-- Provider Summary -->
+
+  <aside class="summary-card"
+         id="booking-summary">
+  </aside>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="../js/pages.js"></script>
+
+</body>
+</html>
